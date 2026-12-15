@@ -8,3 +8,5 @@ Application web mobile (PWA) de services sur site : pass QR dynamique, scanner d
 Sur Vercel : importer ce dépôt, framework « Vite », aucun réglage supplémentaire.
 
 Prototype indépendant, données fictives.
+
+Version en ligne : https://rafiq-demo.vercel.app
