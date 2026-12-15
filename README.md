@@ -9,4 +9,4 @@ Sur Vercel : importer ce dépôt, framework « Vite », aucun réglage suppléme
 
 Prototype indépendant, données fictives.
 
-Version en ligne : https://rafiq-demo.vercel.app
+Version en ligne : https://rafiq-demo-lime.vercel.app
